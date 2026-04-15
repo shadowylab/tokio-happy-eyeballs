@@ -1,0 +1,16 @@
+[package]
+name = "tokio-happy-eyeballs"
+version = "0.1.0"
+edition = "2024"
+description = "Happy Eyeballs (RFC 8305) for dual-stack IPv6/IPv4 connections."
+authors = ["Yuki Kishimoto <yukikishimoto@protonmail.com>"]
+homepage = "https://github.com/shadowylab/tokio-happy-eyeballs"
+repository = "https://github.com/shadowylab/tokio-happy-eyeballs.git"
+license = "MIT"
+rust-version = "1.85.0"
+
+[dependencies]
+tokio = { version = "1", features = ["macros", "net", "time"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
